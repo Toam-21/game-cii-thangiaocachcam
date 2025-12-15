@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "name": "Mùi vị",
+    "icon": "👃",
+    "words": [
+      "chua cay",
+      "ngọt bùi",
+      "cay nồng",
+      "mặn mòi",
+      "béo ngậy",
+      "thơm lừng",
+      "giòn tan",
+      "nhạt nhẽo",
+      "thanh đạm",
+      "nóng sốt"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  },
+  {
+    "id": 2,
+    "name": "Kinh doanh – tài chính",
+    "icon": "💰",
+    "words": [
+      "doanh thu",
+      "lợi nhuận",
+      "chi phí",
+      "ngân sách",
+      "đầu tư",
+      "cổ phần",
+      "lãi suất",
+      "tín dụng",
+      "định giá",
+      "giao dịch"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  },
+  {
+    "id": 3,
+    "name": "Cảm xúc – tính cách",
+    "icon": "😊",
+    "words": [
+      "bâng khuâng",
+      "bồn chồn",
+      "ngậm ngùi",
+      "bức xúc",
+      "phấn khởi",
+      "tủi thân",
+      "kiên định",
+      "bướng bỉnh",
+      "điềm tĩnh",
+      "hào sảng"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  },
+  {
+    "id": 4,
+    "name": "Thiên nhiên – thời tiết",
+    "icon": "🌦️",
+    "words": [
+      "lất phất",
+      "âm u",
+      "nắng gắt",
+      "hanh khô",
+      "se lạnh",
+      "mịt mù",
+      "dập dềnh",
+      "chập chờn",
+      "xao xác",
+      "trơ trọi"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  },
+  {
+    "id": 5,
+    "name": "Giao tiếp – ứng xử",
+    "icon": "💬",
+    "words": [
+      "Uốn lưỡi bảy lần trước khi nói",
+      "Ông nói gà, bà nói vịt",
+      "Nói có sách, mách có chứng",
+      "Ăn trông nồi ngồi trông hướng",
+      "Học ăn học nói, học gói học mở"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "idiom",
+    "round": 2
+  },
+  {
+    "id": 6,
+    "name": "Cảnh giác – mưu mẹo – thị phi",
+    "icon": "⚠️",
+    "words": [
+      "Cháy nhà mới ra mặt chuột",
+      "Cây ngay không sợ chết đứng",
+      "Nước đến chân mới nhảy",
+      "Nuôi ong tay áo, nuôi cáo trong nhà",
+      "Đi đêm có ngày gặp ma"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "idiom",
+    "round": 2
+  },
+  {
+    "id": 7,
+    "name": "Đạo lý – tình nghĩa",
+    "icon": "❤️",
+    "words": [
+      "Ăn quả nhớ kẻ trồng cây",
+      "Anh em như thể tay chân",
+      "Một giọt máu đào hơn ao nước lã",
+      "Một miếng khi đói bằng một gói khi no",
+      "Thương người như thể thương thân"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "idiom",
+    "round": 2
+  },
+  {
+    "id": 8,
+    "name": "Tình yêu",
+    "icon": "💕",
+    "words": [
+      "Nhớ",
+      "Hôn",
+      "Nũng Niu",
+      "Ghen",
+      "Xin Lỗi",
+      "Tán Tỉnh",
+      "Say Nắng",
+      "Quan Tâm",
+      "Chăm Sóc",
+      "Hẹn Hò"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  },
+  {
+    "id": 9,
+    "name": "Chủ đề Noel",
+    "icon": "🎄",
+    "words": [
+      "Tuần lộc",
+      "Cây thông",
+      "Quà tặng",
+      "Bóng châu",
+      "Ngôi sao",
+      "Bít tất",
+      "Nơ",
+      "Nến",
+      "Lò sưởi",
+      "Hang đá"
+    ],
+    "isActive": true,
+    "playedAt": null,
+    "category": "keyword",
+    "round": 1
+  }
+]
