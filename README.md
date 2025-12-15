@@ -79,7 +79,7 @@ docker-compose down
 docker build -t telepathy-game .
 
 # Chạy container
-docker run -d -p 3000:3000 --name telepathy-game telepathy-game
+docker run -d -p 8080:3000 --name telepathy-game telepathy-game
 
 # Xem logs
 docker logs -f telepathy-game
@@ -89,7 +89,7 @@ docker stop telepathy-game
 docker rm telepathy-game
 ```
 
-Ứng dụng sẽ chạy tại [http://localhost:3000](http://localhost:3000)
+Ứng dụng sẽ chạy tại [http://localhost:8080](http://localhost:8080)
 
 ## 🎯 Cấu trúc dự án
 

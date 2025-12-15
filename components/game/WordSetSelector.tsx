@@ -175,7 +175,7 @@ export default function WordSetSelector() {
               return playedHistory ? (
                 <div className="text-center">
                   <p className="text-sm text-gray-600 font-semibold">
-                    Đội "{playedHistory.teamName}" Đã chơi
+                    Đội &quot;{playedHistory.teamName}&quot; Đã chơi
                   </p>
                 </div>
               ) : null;

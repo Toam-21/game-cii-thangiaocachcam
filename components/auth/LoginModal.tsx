@@ -63,6 +63,7 @@ export default function LoginModal() {
           <div className="text-center mb-8">
             {/* Logo công ty và icon PS5 */}
             <div className="mb-6 flex justify-center items-center gap-4">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img 
                 src="/Logo.png" 
                 alt="Logo công ty" 
